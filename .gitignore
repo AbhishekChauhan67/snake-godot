@@ -1,0 +1,21 @@
+# Godot 4 editor cache and imported files
+.godot/
+
+# Exported game builds
+builds/
+*.exe
+*.pck
+*.dmg
+*.zip
+*.x86_64
+
+# Godot C#/Mono (in case C# is added later)
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
